@@ -15,6 +15,7 @@ instance_type = var.instance_type
 # AWS provider v6 uses tags_all
 tags_all = {
 Name = var.name
+Author = "lab05"
 }
 }
 
